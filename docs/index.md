@@ -10,8 +10,8 @@
 <!--!!! Failure "Status: Analyserom er nede"
 	2026-11-20 8:37: Vi opplever for tiden driftsforstyrrelser som påvirker innlogging til Helsedatasenterets portal. Hendelsen oppstod i løpet av kvelden/natten, og feilsøking og utbedringsarbeid pågår.-->
 
-!!! Info "**2026-11-03** - Ny programvare tilgjengelig i Analyserom: NVivo 15"
-	[NVivo](Programvarer/NVivo.md) er et kraftig verktøy for kvalitativ dataanalyse. Ta kontakt med oss for å bestille til analyserommet ditt.
+<!--!!! Info "**2026-11-03** - Ny programvare tilgjengelig i Analyserom: NVivo 15"
+	[NVivo](Programvarer/NVivo.md) er et kraftig verktøy for kvalitativ dataanalyse. Ta kontakt med oss for å bestille til analyserommet ditt.-->
 
 
 ## Oppstartsmanual Analyserom
