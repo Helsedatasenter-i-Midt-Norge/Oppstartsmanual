@@ -14,7 +14,7 @@
 	[NVivo](Programvarer/NVivo.md) er et kraftig verktøy for kvalitativ dataanalyse. Ta kontakt med oss for å bestille til analyserommet ditt.-->
 
 !!! Tip "Windows oppgradering"
-	Mandag 07.12.26 oppgraderes analyserommet til Windows 11 (25H2). For brukerne forventes ingen funksjonelle endringer utover enkelte kosmetiske justeringer i Start-menyen og brukergrensesnittet.
+	Mandag 07.12.26 oppgraderes Analyserom til Windows 11 (25H2). For brukerne forventes ingen funksjonelle endringer utover enkelte kosmetiske justeringer i Start-menyen og brukergrensesnittet.
 
 
 ## Oppstartsmanual Analyserom
