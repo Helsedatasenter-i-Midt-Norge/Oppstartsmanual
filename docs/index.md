@@ -2,10 +2,10 @@
 
 [Helsedatasenter Analyserom innloggingsportal](https://portal.helsedatasenter.no/)
 
-<!--!!! Success "Status: Ingen kjente problemer"-->
+!!! Success "Status: Ingen kjente problemer"
 
-!!! Warning "Applikasjoner ikke tilgjengelig"
-	Vi har oppdaget en feil med å tilgjengeliggjøre applikasjoner i Analyserom. Problemet er ikke relatert til oppgradering til 25H2. Vi jobber med det å håper å ha appene tilbake i løpet av kort tid.
+<!--!!! Warning "Applikasjoner ikke tilgjengelig"
+	Vi har oppdaget en feil med å tilgjengeliggjøre applikasjoner i Analyserom. Problemet er ikke relatert til oppgradering til 25H2. Vi jobber med det å håper å ha appene tilbake i løpet av kort tid.-->
 
 <!--!!! Failure "Status: Analyserom er nede"
 	2026-11-20 8:37: Vi opplever for tiden driftsforstyrrelser som påvirker innlogging til Helsedatasenterets portal. Hendelsen oppstod i løpet av kvelden/natten, og feilsøking og utbedringsarbeid pågår.-->
